@@ -1,1 +1,1 @@
-In progress - the lock covers fit over the locks, but do not have a system to snap in place yet so they're not functional.
+In progress - the lock covers fit over the lock and snaps into place when printed with PLA on a FlashForge Adventure 5M. Needs to be tested with better filaments. I'm also considering a mechanism for revealing the lock without removing the snapped on cover for easier access. 
