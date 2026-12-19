@@ -2,6 +2,8 @@
 
 3D-printed covers for the exterior locks on EKKOs (up to 2025).
 
+**Can't print them yourself?** [Buy a printed set of 18 TPU covers (every exterior lock), shipping included in the US](https://wefoundadventure.com/shop/ekko-accessories/ekko-lock-covers).
+
 There are two versions. Their source files aren't compatible: v1 is a Fusion 360 design, and v2 is a build123d (Python) script that builds on v1's geometry. So each lives in its own folder.
 
 ## v2 — TPU flip-top (latest, recommended)
